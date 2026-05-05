@@ -1,5 +1,13 @@
 # Hi, I'm Yuvraj 👋
 
+## 📈 Current Focus
+- Building Machine Learning projects
+- Learning data preprocessing & model evaluation
+
+## 🛠️ Tools
+- Python, Pandas, NumPy, Scikit-learn
+- Github, Matplotlib
+
 🎓 B.Tech CSE (AI/ML) Student  
 💻 Aspiring Machine Learning Engineer  
 📊 Passionate about Data Analysis & AI  
